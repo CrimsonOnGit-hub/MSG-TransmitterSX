@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: discord-bot
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python discord_bot.py
+    envVars:
+      - key: DISCORD_TOKEN
+        sync: false
+      - key: UNITY_HOST
+        value: localhost
+      - key: UNITY_PORT
+        value: 25001
